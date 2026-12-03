@@ -3,7 +3,7 @@
   inline-size: 100%;
   background-color: var(--bg-color);
   color: var(--text-color);
-  font-family: var(--main-font, monospace);
+  font-family: var(--main-font, monospace), monospace;
   font-size: var(--text-size);
   line-height: var(--text-line-height);
   background-image: var(--bg-image);
